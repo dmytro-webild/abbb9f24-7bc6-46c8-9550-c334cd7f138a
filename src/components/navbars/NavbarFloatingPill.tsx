@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import useMenuDialog from "@/components/kit/useMenuDialog";
+import SlideArrowButton from "@/components/showcase/SlideArrowButton";
 
 type NavItem = { name: string; href: string };
 
@@ -80,9 +81,9 @@ const NavbarFloatingPill = ({ brand, logoSrc, navItems, cta, menuText = "Menu", 
 
           <div className="flex shrink-0 items-center gap-[0.5rem]">
             {cta && (
-              <a href={cta.href} className="btn-secondary btn-nav btn-sm hidden lg:inline-flex">
-                {cta.text}
-              </a>
+              <div className="hidden lg:inline-flex">
+                <SlideArrowButton href={cta.href} text={cta.text} variant="secondary" className="text-sm py-1" />
+              </div>
             )}
             <button
               type="button"
@@ -141,9 +142,7 @@ const NavbarFloatingPill = ({ brand, logoSrc, navItems, cta, menuText = "Menu", 
                   ))}
                 </div>
                 {cta && (
-                  <a href={cta.href} onClick={() => setOpen(false)} className="btn-primary self-start lg:hidden">
-                    {cta.text}
-                  </a>
+                  <SlideArrowButton href={cta.href} onClick={() => setOpen(false)} text={cta.text} variant="primary" className="self-start lg:hidden" />
                 )}
               </div>
             </motion.div>

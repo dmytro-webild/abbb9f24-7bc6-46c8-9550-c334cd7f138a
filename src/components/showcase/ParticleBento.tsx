@@ -10,6 +10,8 @@ import MarkerText from "@/components/kit/MarkerText";
 import { BEAD_FRAGMENT, BEAD_VERTEX, BeadCloud, StirField } from "@/components/kit/beadCloud";
 import "./markerReveal.css";
 
+import SlideArrowButton from "./SlideArrowButton";
+
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type ParticleShape = "screen" | "code" | "pen" | "bag" | "chart" | "globe";
@@ -430,14 +432,10 @@ const ParticleBento = ({ items = DEFAULT_ITEMS, label, title, primaryButton, sec
                 {(primaryButton || secondaryButton) && (
                   <div className="flex flex-wrap items-center gap-3">
                     {primaryButton && (
-                      <a href={primaryButton.href} className="btn-primary">
-                        {primaryButton.text}
-                      </a>
+                      <SlideArrowButton href={primaryButton.href} text={primaryButton.text} variant="primary" />
                     )}
                     {secondaryButton && (
-                      <a href={secondaryButton.href} className="btn-secondary bg-card">
-                        {secondaryButton.text}
-                      </a>
+                      <SlideArrowButton href={secondaryButton.href} text={secondaryButton.text} variant="secondary" />
                     )}
                   </div>
                 )}

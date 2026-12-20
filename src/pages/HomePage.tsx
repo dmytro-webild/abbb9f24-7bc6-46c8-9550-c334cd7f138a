@@ -1,5 +1,6 @@
 import NameWipeLoader from "@/components/showcase/NameWipeLoader";
 import LightCurtainHero from "@/components/showcase/LightCurtainHero";
+import WarpGradientBackground from "@/components/showcase/WarpGradientBackground";
 import ParticleBento from "@/components/showcase/ParticleBento";
 import SpatialCardSlider from "@/components/showcase/SpatialCardSlider";
 import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
@@ -89,14 +90,16 @@ export default function HomePage() {
 
       {/* Section 1: Hero */}
       <div id="hero" data-section="hero" data-webild-section="Hero" className="relative z-10">
-        <LightCurtainHero
-          title={"Personalized AI Education\nEngineered for Mastery"}
-          tag="Next-Gen Adaptive Learning Platform"
-          description="GrowthMind AI dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
-          primaryButton={{ text: "Explore Platform", href: "#services" }}
-          secondaryButton={{ text: "Get Started Free", href: "#contact-dark-form-card" }}
-          colours={heroColours}
-        />
+        <WarpGradientBackground palette="glacier" speed={0.4} pointerStrength={1.6} className="w-full">
+          <LightCurtainHero
+            title={"Personalized AI Education\nEngineered for Mastery"}
+            tag="Next-Gen Adaptive Learning Platform"
+            description="GrowthMind AI dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
+            primaryButton={{ text: "Explore Platform", href: "#services" }}
+            secondaryButton={{ text: "Get Started Free", href: "#contact-dark-form-card" }}
+            colours={heroColours}
+          />
+        </WarpGradientBackground>
       </div>
 
       {/* Hero Live Telemetry Metric Strip */}
