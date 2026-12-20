@@ -77,7 +77,7 @@ export default function NeuralNetworkCanvas({
   }, [autoMorph, activePattern]);
 
   const [metrics, setMetrics] = useState({
-    synapses: 1420,
+    synapses: 2400,
     accuracy: "99.8%",
     latency: "0.6ms",
   });
