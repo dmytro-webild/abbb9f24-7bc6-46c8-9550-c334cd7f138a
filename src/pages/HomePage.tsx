@@ -16,21 +16,20 @@ export default function HomePage() {
       />
 
       <LoaderChipFill
-        label="MindFlow AI"
+        label="GrowthMind AI"
       />
 
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
-          tag="Adaptive AI Education Platform"
-          title="Master AI Skills. Lead the Future."
-          description="Unlock the future of intelligence with our premium, adaptive learning environment designed for forward-thinkers."
+          tag="Neural Network AI Platform"
+          title="Neural Intelligence. Mind Amplified."
+          description="Unlock the future of artificial intelligence with GrowthMind AI's adaptive neural network architecture and interactive deep learning environment."
+          showNeuralNet={true}
           primaryButton={{
             text: "Get Started",
             href: "#contact-dark-form-card"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/abstract-techno-background-with-flowing-particle_1048-14255.jpg"
-          imageAlt="glowing blue data particles"
           introDelay={1.2}
           kpis={[
             {
@@ -233,7 +232,7 @@ export default function HomePage() {
           items={[
             {
               company: "TechStream",
-              quote: "The adaptive AI curriculum allowed our analytics team to master neural networks in weeks. MindFlow AI's hands-on projects directly accelerated our model deployment.",
+              quote: "The adaptive AI curriculum allowed our analytics team to master neural networks in weeks. GrowthMind AI's hands-on projects directly accelerated our model deployment.",
               name: "Elena V.",
               role: "Data Analyst",
               imageSrc: "https://img.b2bpic.net/free-photo/female-business-analyst-looking-dashboard-with-company-research-results-laptop-screen-remote-corporate-worker-analyzing-diagrams-pie-charts-computer-home-office-evening_482257-48383.jpg",
@@ -250,7 +249,7 @@ export default function HomePage() {
             },
             {
               company: "FutureAI",
-              quote: "MindFlow AI gave me the practical deep learning skills needed to transition into senior engineering. The interactive simulations were unmatched.",
+              quote: "GrowthMind AI gave me the practical deep learning skills needed to transition into senior engineering. The interactive simulations were unmatched.",
               name: "Marcus T.",
               role: "AI Engineer",
               imageSrc: "https://img.b2bpic.net/free-photo/male-developer-entering-binary-data-terminal-panel_482257-75385.jpg",
@@ -267,7 +266,7 @@ export default function HomePage() {
             },
             {
               company: "Innovate",
-              quote: "Our entire engineering department upskilled with MindFlow AI. The structured modules and high-performance learning environment delivered immediate ROI.",
+              quote: "Our entire engineering department upskilled with GrowthMind AI. The structured modules and high-performance learning environment delivered immediate ROI.",
               name: "Sarah C.",
               role: "Dev Manager",
               imageSrc: "https://img.b2bpic.net/free-photo/happy-satisfied-group-diverse-entrepreneurs-hugging-each-other_482257-118715.jpg",
@@ -345,7 +344,7 @@ export default function HomePage() {
             company: "Company or Institution",
             message: "Tell us about your learning background and objectives."
           }}
-          title="Accelerate Your Future with MindFlow AI"
+          title="Accelerate Your Future with GrowthMind AI"
         />
       </div>
     </>
