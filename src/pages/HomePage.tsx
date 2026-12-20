@@ -23,32 +23,32 @@ const platformCards = [
   {
     title: "Machine Learning Architectures",
     description: "Deep dive into transformers, neural networks, and scalable model optimization.",
-    imageSrc: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Futuristic digital neural network visualization screen"
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg",
+    imageAlt: "Close up on beautiful optical fiber details"
   },
   {
     title: "Full-Stack AI Engineering",
     description: "Build robust AI applications with modern vector databases and microservices.",
-    imageSrc: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Software developer coding on futuristic monitor"
+    imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg",
+    imageAlt: "Futurism perspective of digital nomads lifestyle"
   },
   {
     title: "Autonomous AI Agents",
     description: "Architect multi-agent systems with self-correcting task execution loops.",
-    imageSrc: "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Artificial intelligence agent graphic rendering"
+    imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg",
+    imageAlt: "Shoot of fantastic alien"
   },
   {
     title: "Adaptive Data Analytics",
     description: "Real-time telemetry and predictive data pipelines for intelligent platforms.",
-    imageSrc: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "Complex data visualization dashboards and analytics"
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
+    imageAlt: "Close up hands holding tablet"
   },
   {
     title: "Cloud Native AI Infrastructure",
     description: "Scale distributed GPU clusters and low-latency inference endpoints globally.",
-    imageSrc: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
-    imageAlt: "High-tech glowing datacenter server racks"
+    imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg",
+    imageAlt: "Optical fiber background"
   }
 ];
 
@@ -184,8 +184,8 @@ export default function HomePage() {
             company: "Tech Corp / University",
             message: "I want to master AI engineering..."
           }}
-          imageSrc="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
-          imageAlt="Learner studying with GrowthMind AI"
+          imageSrc="https://img.b2bpic.net/free-photo/young-female-adult-listening-therapy-music-working-her-bachelor-paper_482257-123353.jpg"
+          imageAlt="Young female adult listening to therapy music and working on her bachelor paper"
         />
       </div>
     </>
