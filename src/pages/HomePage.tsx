@@ -29,32 +29,32 @@ const platformCards = [
   {
     title: "Machine Learning Architectures",
     description: "Deep dive into transformers, neural networks, and scalable model optimization.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg?_wi=1",
-    imageAlt: "Close up on beautiful optical fiber details"
+    imageSrc: "photo://students collaborating on laptops learning machine learning algorithms in modern classroom",
+    imageAlt: "Students collaborating on machine learning code around a classroom desk"
   },
   {
     title: "Full-Stack AI Engineering",
     description: "Build robust AI applications with modern vector databases and microservices.",
-    imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg?_wi=1",
-    imageAlt: "Futurism perspective of digital nomads lifestyle"
+    imageSrc: "photo://diverse team of software developers coding together around a laptop",
+    imageAlt: "Diverse team of software developers discussing code together"
   },
   {
     title: "Autonomous AI Agents",
     description: "Architect multi-agent systems with self-correcting task execution loops.",
-    imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg?_wi=1",
-    imageAlt: "Shoot of fantastic alien"
+    imageSrc: "photo://group of adult learners brainstorming artificial intelligence workflows with sticky notes",
+    imageAlt: "Group of learners brainstorming AI agent workflows together"
   },
   {
     title: "Adaptive Data Analytics",
     description: "Real-time telemetry and predictive data pipelines for intelligent platforms.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=1",
-    imageAlt: "Close up hands holding tablet"
+    imageSrc: "photo://mentor guiding a student through coding exercise on computer screen",
+    imageAlt: "Mentor guiding a student through computer programming exercise"
   },
   {
     title: "Cloud Native AI Infrastructure",
     description: "Scale distributed GPU clusters and low-latency inference endpoints globally.",
-    imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg?_wi=1",
-    imageAlt: "Optical fiber background"
+    imageSrc: "photo://collaborative tech workshop with participants working on laptops together",
+    imageAlt: "Workshop participants collaborating on tech infrastructure"
   }
 ];
 
@@ -122,36 +122,36 @@ export default function HomePage() {
             {
               title: "Adaptive Learning Engine",
               description: "Real-time AI comprehension analysis and custom practice problem generation dynamically tuned to your learning pace.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg?_wi=2",
-              imageAlt: "Close up on beautiful optical fiber details",
+              imageSrc: "photo://student and mentor discussing adaptive learning exercises on laptop",
+              imageAlt: "Student and mentor discussing adaptive learning lesson",
               tone: "secondary",
             },
             {
               title: "Interactive Lab Simulations",
               description: "Hands-on pair-programming style code sandbox with real-time browser execution and live model feedback.",
-              imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg?_wi=2",
-              imageAlt: "Futurism perspective of digital nomads lifestyle",
+              imageSrc: "photo://two young programmers pair programming collaboratively on dual monitors",
+              imageAlt: "Two programmers pair-programming in a collaborative lab environment",
               tone: "muted",
             },
             {
               title: "Precision Skill Matrix",
               description: "Real-time telemetry tracking skill gaps, concept mastery, and continuous career growth milestones.",
-              imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg?_wi=2",
-              imageAlt: "Shoot of fantastic alien",
+              imageSrc: "photo://diverse group of adult learners studying together at modern discussion table",
+              imageAlt: "Diverse group of adult learners studying and reviewing progress together",
               tone: "card",
             },
             {
               title: "Global Knowledge Mesh",
               description: "Collaborative mentor network, peer code reviews, and distributed AI research community access.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=2",
-              imageAlt: "Close up hands holding tablet",
+              imageSrc: "photo://collaborative study group of students working together in bright modern library",
+              imageAlt: "Collaborative study group of students exchanging ideas",
               tone: "deep",
             },
             {
               title: "Verified Skill Badges",
               description: "Cryptographically verifiable certificates and portfolio credentials recognized by top technology hiring partners.",
-              imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg?_wi=2",
-              imageAlt: "Optical fiber background",
+              imageSrc: "photo://happy student receiving achievement badge and celebrating with workshop peers",
+              imageAlt: "Happy learner celebrating skill achievement with workshop peers",
               tone: "tint",
             },
           ]}
@@ -236,8 +236,8 @@ export default function HomePage() {
             company: "Tech Corp / University",
             message: "I want to master AI engineering..."
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/young-female-adult-listening-therapy-music-working-her-bachelor-paper_482257-123353.jpg"
-          imageAlt="Young female adult listening to therapy music and working on her bachelor paper"
+          imageSrc="photo://diverse students studying together in a modern collaborative workspace"
+          imageAlt="Diverse students studying collaboratively in a modern tech workspace"
         />
       </div>
     </div>
