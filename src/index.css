@@ -9,15 +9,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #1e293b;
-  --primary-cta-text: #f8fafc;
-  --secondary-cta: #f8fafc;
-  --secondary-cta-text: #0f172a;
-  --background-accent: #2563eb;
+  --primary-cta: #38bdf8;
+  --primary-cta-text: #030712;
+  --secondary-cta: #1e293b;
+  --secondary-cta-text: #f8fafc;
+  --background-accent: #818cf8;
 
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --card: #f8fafc;
+  --background: #07090e;
+  --foreground: #f8fafc;
+  --card: #0f1420;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -25,16 +25,16 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ffffff;
-  --muted-foreground: #4e5565;
+  --muted: #111827;
+  --muted-foreground: #94a3b8;
   --accent: var(--background-accent);
-  --accent-foreground: #e6f4ff;
-  --deep: #1e293b;
+  --accent-foreground: #ffffff;
+  --deep: #030712;
   --deep-foreground: #f8fafc;
-  --destructive: #e5484d;
-  --destructive-foreground: #161616;
-  --border: #ebeae8;
-  --input: #ebeae8;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.1);
   --ring: var(--primary-cta);
 
   --font-heading: "Geist", "Inter Display", ui-sans-serif, system-ui, sans-serif;
