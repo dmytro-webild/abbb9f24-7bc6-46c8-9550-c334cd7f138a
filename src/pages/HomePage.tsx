@@ -6,6 +6,9 @@ import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
 import MarkerText from "@/components/kit/MarkerText";
+import BeamsBackground from "@/components/kit/BeamsBackground";
+import HeroTelemetryBar from "@/components/sections/hero/HeroTelemetryBar";
+import InteractiveLabSandbox from "@/components/sections/features/InteractiveLabSandbox";
 
 const heroColours: [number, string][] = [
   [0.18, "#030712"],
@@ -78,11 +81,14 @@ const testimonialsData = [
 
 export default function HomePage() {
   return (
-    <>
+    <div className="relative isolate">
+      {/* Dynamic Laser Beams Background across page */}
+      <BeamsBackground lines={54} beams={48} className="fixed inset-0 z-0 opacity-40 pointer-events-none" />
+
       <NameWipeLoader name="GrowthMind AI" />
 
       {/* Section 1: Hero */}
-      <div id="hero" data-section="hero" data-webild-section="Hero">
+      <div id="hero" data-section="hero" data-webild-section="Hero" className="relative z-10">
         <LightCurtainHero
           title={"Personalized AI Education\nEngineered for Mastery"}
           tag="Next-Gen Adaptive Learning Platform"
@@ -93,8 +99,11 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Hero Live Telemetry Metric Strip */}
+      <HeroTelemetryBar />
+
       {/* Section 2: Features / Core Intelligence */}
-      <div id="services" data-section="services" data-webild-section="Services">
+      <div id="services" data-section="services" data-webild-section="Services" className="relative z-10">
         <ParticleBento
           label="Core Intelligence"
           title="Dynamic WebGL & AI Powered Learning Engine"
@@ -111,10 +120,15 @@ export default function HomePage() {
         />
       </div>
 
+      {/* Section 2.5: Interactive Lab Simulator Sandbox */}
+      <div id="sandbox-simulator" data-section="sandbox-simulator" data-webild-section="Features" className="relative z-10">
+        <InteractiveLabSandbox />
+      </div>
+
       {/* Section 3: Platform Showcase */}
-      <div id="gallery-tilt-cards" data-section="gallery-tilt-cards" className="py-[var(--section-space)] bg-background text-foreground overflow-hidden">
+      <div id="gallery-tilt-cards" data-section="gallery-tilt-cards" className="relative z-10 py-[var(--section-space)] bg-background/80 backdrop-blur-sm text-foreground overflow-hidden border-t border-border/40">
         <div className="mx-auto flex w-[var(--container)] flex-col items-center mb-12 text-center">
-          <p className="rounded-full bg-secondary px-3.5 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-secondary-foreground whitespace-nowrap">
+          <p className="rounded-full bg-sky-500/10 border border-sky-500/20 px-4 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-sky-400 whitespace-nowrap shadow-sm">
             Curriculum Spotlight
           </p>
           <MarkerText as="h2" color="var(--foreground)" className="mt-5 max-w-[16em] font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)]">
@@ -128,9 +142,9 @@ export default function HomePage() {
       </div>
 
       {/* Section 4: Learners / Testimonials */}
-      <div id="customers" data-section="customers" className="py-[var(--section-space)] bg-background border-y border-border/40">
+      <div id="customers" data-section="customers" className="relative z-10 py-[var(--section-space)] bg-background/90 backdrop-blur-sm border-y border-border/40">
         <div className="mx-auto flex w-[var(--container)] flex-col items-center mb-16 text-center">
-          <p className="rounded-full bg-secondary px-3.5 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-secondary-foreground whitespace-nowrap">
+          <p className="rounded-full bg-indigo-500/10 border border-indigo-500/20 px-4 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-indigo-300 whitespace-nowrap shadow-sm">
             Learner Stories
           </p>
           <MarkerText as="h2" color="var(--foreground)" className="mt-5 max-w-[16em] font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)]">
@@ -141,7 +155,7 @@ export default function HomePage() {
       </div>
 
       {/* Section 5: FAQ */}
-      <div id="faq-tray-accordion-1" data-section="faq-tray-accordion-1" data-webild-section="FAQ">
+      <div id="faq-tray-accordion-1" data-section="faq-tray-accordion-1" data-webild-section="FAQ" className="relative z-10">
         <FaqTrayAccordion
           tag="FAQ"
           title="Frequently Asked Questions"
@@ -168,7 +182,7 @@ export default function HomePage() {
       </div>
 
       {/* Section 6: Contact / Enrollment */}
-      <div id="contact-dark-form-card" data-section="contact-dark-form-card" data-webild-section="Contact">
+      <div id="contact-dark-form-card" data-section="contact-dark-form-card" data-webild-section="Contact" className="relative z-10">
         <ContactDarkFormCard
           title="Accelerate Your Career with GrowthMind AI"
           formTitle="Request Learning Access"
@@ -188,6 +202,6 @@ export default function HomePage() {
           imageAlt="Young female adult listening to therapy music and working on her bachelor paper"
         />
       </div>
-    </>
+    </div>
   );
 }
