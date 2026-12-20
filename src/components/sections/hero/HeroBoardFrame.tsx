@@ -5,6 +5,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import MakroTitle from "@/components/kit/MakroTitle";
 import { MotionMedia } from "@/components/kit/Media";
+import NeuralNetworkCanvas from "@/components/kit/NeuralNetworkCanvas";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -18,8 +19,9 @@ type HeroBoardFrameProps = {
   description?: string;
   primaryButton?: Button;
   secondaryButton?: Button;
-  imageSrc: string;
+  imageSrc?: string;
   imageAlt?: string;
+  showNeuralNet?: boolean;
   kpis?: Kpi[];
   introDelay?: number;
   ariaLabel?: string;
@@ -79,6 +81,7 @@ const HeroBoardFrame = ({
   secondaryButton,
   imageSrc,
   imageAlt = "",
+  showNeuralNet = true,
   kpis = [],
   introDelay = 0,
   ariaLabel,
@@ -145,23 +148,27 @@ const HeroBoardFrame = ({
           initial={reduce ? false : { opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.01, delay: introDelay + BOARD_AT }}
-          className="rounded-[var(--radius-card)] bg-card p-[clamp(0.375rem,1vw,0.75rem)]"
+          className="rounded-[var(--radius-card)] bg-card p-[clamp(0.375rem,1vw,0.75rem)] shadow-2xl ring-1 ring-border/50"
         >
           <motion.div
             initial={reduce ? false : { opacity: 0, clipPath: "inset(6% 6% 6% 6% round 16px)" }}
             animate={{ opacity: 1, clipPath: "inset(0% 0% 0% 0% round 16px)" }}
             transition={{ ...calm, delay: introDelay + BOARD_AT }}
-            className="aspect-[4/3] overflow-hidden rounded-[var(--radius-image)] sm:aspect-[16/10] lg:aspect-[16/9]"
+            className="aspect-[4/3] overflow-hidden rounded-[var(--radius-image)] sm:aspect-[16/10] lg:aspect-[16/9] min-h-[320px] sm:min-h-[420px] relative"
           >
-            <MotionMedia
-              src={imageSrc}
-              alt={imageAlt}
-              loading="eager"
-              decoding="async"
-              fetchPriority="high"
-              style={{ y: imageY, scale: 1.12 }}
-              className="size-full object-cover"
-            />
+            {showNeuralNet ? (
+              <NeuralNetworkCanvas className="absolute inset-0 size-full" showHud interactive />
+            ) : imageSrc ? (
+              <MotionMedia
+                src={imageSrc}
+                alt={imageAlt}
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
+                style={{ y: imageY, scale: 1.12 }}
+                className="size-full object-cover"
+              />
+            ) : null}
           </motion.div>
         </motion.div>
         {kpis.slice(0, 3).map((kpi, i) => (

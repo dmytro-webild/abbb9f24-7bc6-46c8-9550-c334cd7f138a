@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="white" data-pattern="glow">
       <header data-webild-section="Header">
         <NavbarFloatingPill
-          brand="MindFlow AI"
+          brand="GrowthMind AI"
           navItems={[
             {
               name: "About",
@@ -42,8 +42,8 @@ export default function Layout() {
       </main>
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
-          brand="MindFlow AI"
-          wordmark="MindFlow AI"
+          brand="GrowthMind AI"
+          wordmark="GrowthMind AI"
           columns={[
             {
               title: "Curriculum",
@@ -118,7 +118,7 @@ export default function Layout() {
               ]
             }
           ]}
-          copyright="© 2026 MindFlow AI. All rights reserved."
+          copyright="© 2026 GrowthMind AI. All rights reserved."
           topText="Back to top"
         />
       </footer>
