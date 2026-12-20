@@ -8,6 +8,8 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { frameBudget } from "@/components/kit/frameBudget";
 
+import SlideArrowButton from "./SlideArrowButton";
+
 gsap.registerPlugin(SplitText);
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
@@ -803,7 +805,7 @@ const LightCurtainHero = ({ title, tag, tagImageSrc, description, primaryButton,
       ref={heroRef}
       aria-label={ariaLabel}
       data-intro="pending"
-      className={cn("relative isolate flex min-h-[85vh] w-full flex-col justify-end overflow-hidden bg-background px-[var(--gutter)] pb-[var(--section-space)] pt-[clamp(6.5rem,10vh,9rem)] text-foreground", className)}
+      className={cn("relative isolate flex min-h-[85vh] w-full flex-col justify-end overflow-hidden bg-transparent px-[var(--gutter)] pb-[var(--section-space)] pt-[clamp(6.5rem,10vh,9rem)] text-foreground", className)}
     >
       <div ref={hostRef} aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-90 mix-blend-screen" />
       <div ref={copyRef} className="invisible relative z-[1] mx-auto flex w-[var(--container)] flex-col items-start gap-[1.75rem] min-[880px]:flex-row min-[880px]:items-end min-[880px]:justify-between min-[880px]:gap-[2.5rem]">
@@ -831,21 +833,19 @@ const LightCurtainHero = ({ title, tag, tagImageSrc, description, primaryButton,
           )}
         </div>
         <div className="-m-[0.25rem] flex shrink-0 flex-wrap gap-[0.75rem] overflow-clip p-[0.25rem]">
-          <a
+          <SlideArrowButton
             data-button
             href={primaryButton.href}
-            className="btn-primary btn-lg"
-          >
-            {primaryButton.text}
-          </a>
+            text={primaryButton.text}
+            variant="primary"
+          />
           {secondaryButton && (
-            <a
+            <SlideArrowButton
               data-button
               href={secondaryButton.href}
-              className="btn-secondary btn-lg bg-card"
-            >
-              {secondaryButton.text}
-            </a>
+              text={secondaryButton.text}
+              variant="secondary"
+            />
           )}
         </div>
       </div>

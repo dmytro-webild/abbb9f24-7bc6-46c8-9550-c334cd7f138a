@@ -6,6 +6,7 @@ import { useImageReady, usePreloadImages } from "@/components/kit/kitMotion";
 import MakroTitle from "@/components/kit/MakroTitle";
 import { MotionMedia } from "@/components/kit/Media";
 import { useSiteForm } from "@/components/kit/submitForm";
+import SlideArrowButton from "@/components/showcase/SlideArrowButton";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -174,9 +175,14 @@ const ContactDarkFormCard = ({
               />
             </div>
             <div className="mt-auto flex flex-col gap-3">
-              <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary w-full disabled:cursor-default disabled:opacity-60">
-                {form.sending ? sendingText : form.failed ? errorText : submitText}
-              </button>
+              <SlideArrowButton
+                type="submit"
+                disabled={form.sent || form.sending}
+                ariaLabel={form.sending ? sendingText : form.failed ? errorText : submitText}
+                text={form.sending ? sendingText : form.failed ? errorText : submitText}
+                variant="primary"
+                className="w-full justify-center"
+              />
               <AnimatePresence>
                 {form.sent && (
                   <motion.p

@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Terminal, CheckCircle2, Play, ArrowRight, Code2, Sparkles } from "lucide-react";
+import { Terminal, CheckCircle2, Play, Code2, Sparkles } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import MakroTitle from "@/components/kit/MakroTitle";
 
@@ -84,6 +84,8 @@ const results = await retriever.query("Transformer architecture breakdown");`,
     ]
   }
 ];
+
+import SlideArrowButton from "@/components/showcase/SlideArrowButton";
 
 export default function InteractiveLabSandbox() {
   const reduce = useReducedMotion();
@@ -259,13 +261,12 @@ export default function InteractiveLabSandbox() {
                 </span>
                 <span>Unlimited API Access</span>
               </div>
-              <a
+              <SlideArrowButton
                 href="#contact-dark-form-card"
-                className="btn-primary w-full justify-center"
-              >
-                <span>Unlock Full Course Modules</span>
-                <ArrowRight className="w-4 h-4" />
-              </a>
+                text="Unlock Full Course Modules"
+                variant="primary"
+                className="w-full justify-center"
+              />
             </div>
           </div>
         </motion.div>
