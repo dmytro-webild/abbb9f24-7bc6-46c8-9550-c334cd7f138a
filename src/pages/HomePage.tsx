@@ -1,350 +1,191 @@
-import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
-import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
-import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
-import GalleryTiltCards from "@/components/sections/gallery/GalleryTiltCards";
-import TestimonialSpotlightCarousel from "@/components/sections/testimonial/TestimonialSpotlightCarousel";
+import NameWipeLoader from "@/components/showcase/NameWipeLoader";
+import LightCurtainHero from "@/components/showcase/LightCurtainHero";
+import ParticleBento from "@/components/showcase/ParticleBento";
+import SpatialCardSlider from "@/components/showcase/SpatialCardSlider";
+import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
-import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
-import FullSiteNeuralBackground from "@/components/kit/FullSiteNeuralBackground";
-import LoaderChipFill from "@/components/loaders/LoaderChipFill";
+import MarkerText from "@/components/kit/MarkerText";
+
+const heroColours: [number, string][] = [
+  [0.18, "#030712"],
+  [0.28, "#0369a1"],
+  [0.35, "#0284c7"],
+  [0.45, "#38bdf8"],
+  [0.55, "#818cf8"],
+  [0.65, "#6366f1"],
+  [0.78, "#312e81"],
+  [0.9, "#090d16"],
+  [1.0, "#030712"],
+];
+
+const platformCards = [
+  {
+    title: "Machine Learning Architectures",
+    description: "Deep dive into transformers, neural networks, and scalable model optimization.",
+    imageSrc: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
+    imageAlt: "Futuristic digital neural network visualization screen"
+  },
+  {
+    title: "Full-Stack AI Engineering",
+    description: "Build robust AI applications with modern vector databases and microservices.",
+    imageSrc: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+    imageAlt: "Software developer coding on futuristic monitor"
+  },
+  {
+    title: "Autonomous AI Agents",
+    description: "Architect multi-agent systems with self-correcting task execution loops.",
+    imageSrc: "https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80",
+    imageAlt: "Artificial intelligence agent graphic rendering"
+  },
+  {
+    title: "Adaptive Data Analytics",
+    description: "Real-time telemetry and predictive data pipelines for intelligent platforms.",
+    imageSrc: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+    imageAlt: "Complex data visualization dashboards and analytics"
+  },
+  {
+    title: "Cloud Native AI Infrastructure",
+    description: "Scale distributed GPU clusters and low-latency inference endpoints globally.",
+    imageSrc: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+    imageAlt: "High-tech glowing datacenter server racks"
+  }
+];
+
+const testimonialsData = [
+  {
+    quote: "GrowthMind AI completely reshaped how I master complex algorithms. The adaptive feedback loop cut my learning curve in half.",
+    name: "Alex Rivera",
+    role: "Senior AI Engineer, NeuralScale",
+    logoText: "NeuralScale",
+    mark: "pills" as const
+  },
+  {
+    quote: "The real-time interactive lab simulations felt like pair-programming with a world-class principal architect. Simply unmatched!",
+    name: "Dr. Elena Rostova",
+    role: "Lead Researcher, Quantum Mind Labs",
+    logoText: "Quantum Mind",
+    mark: "diamond" as const
+  },
+  {
+    quote: "From zero neural network experience to deploying autonomous agents in production in record time. Transformative platform.",
+    name: "Marcus Vance",
+    role: "Tech Lead, Apex Systems",
+    logoText: "Apex Tech",
+    mark: "circle" as const
+  }
+];
 
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop />
-      <FullSiteNeuralBackground />
+      <NameWipeLoader name="GrowthMind AI" />
 
-      <LoaderChipFill
-        label="GrowthMind AI"
-      />
-
-      <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
-        <HeroBoardFrame
-          className="bg-transparent"
-          tag="Neural Network AI Platform"
-          title="Neural Intelligence. Mind Amplified."
-          description="Unlock the future of artificial intelligence with GrowthMind AI's adaptive neural network architecture and interactive deep learning environment."
-          showNeuralNet={true}
-          primaryButton={{
-            text: "Get Started",
-            href: "#contact-dark-form-card"
-          }}
-          introDelay={1.2}
-          kpis={[
-            {
-              label: "Graduation Rate",
-              value: "98%",
-              delta: "+5%",
-              trend: [
-                88,
-                90,
-                92,
-                94,
-                95,
-                98
-              ]
-            },
-            {
-              label: "Verified Skills",
-              value: "5k+",
-              delta: "+1.2k"
-            },
-            {
-              label: "Active Learners",
-              value: "12,400",
-              delta: "+24%",
-              trend: [
-                8000,
-                9200,
-                10100,
-                11000,
-                12400
-              ]
-            }
-          ]}
+      {/* Section 1: Hero */}
+      <div id="hero" data-section="hero" data-webild-section="Hero">
+        <LightCurtainHero
+          title={"Personalized AI Education\nEngineered for Mastery"}
+          tag="Next-Gen Adaptive Learning Platform"
+          description="GrowthMind AI dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
+          primaryButton={{ text: "Explore Platform", href: "#services" }}
+          secondaryButton={{ text: "Get Started Free", href: "#contact-dark-form-card" }}
+          colours={heroColours}
         />
       </div>
 
-      <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
-        <AboutStatementIconRow
-          className="bg-transparent"
-          title="We bridge the gap between human potential and artificial intelligence through immersive, high-quality courseware and interactive simulations."
+      {/* Section 2: Features / Core Intelligence */}
+      <div id="services" data-section="services" data-webild-section="Services">
+        <ParticleBento
+          label="Core Intelligence"
+          title="Dynamic WebGL & AI Powered Learning Engine"
+          primaryButton={{ text: "View Course Modules", href: "#gallery-tilt-cards" }}
+          secondaryButton={{ text: "Enroll Now", href: "#contact-dark-form-card" }}
           items={[
-            {
-              icon: "sparkles",
-              title: "Adaptive Learning Engine",
-              description: "Personalized AI curriculum that adjusts to your pace and learning goals."
-            },
-            {
-              icon: "graduation-cap",
-              title: "Industry Mentorship",
-              description: "Learn directly from senior AI engineers and research scientists in live tracks."
-            },
-            {
-              icon: "trophy",
-              title: "Verified Skills Output",
-              description: "Build production-ready AI projects with verified certifications for career advancement."
-            }
+            { title: "Adaptive Learning Engine", tags: ["Adaptive", "Real-Time AI"], shape: "screen" },
+            { title: "Interactive Lab Simulations", tags: ["Hands-on", "Live Code"], shape: "code" },
+            { title: "Precision Skill Matrix", tags: ["Analytics", "Gap Tracking"], shape: "chart" },
+            { title: "Global Knowledge Mesh", tags: ["Global", "Mentorship"], shape: "globe" },
+            { title: "Verified Skill Badges", tags: ["Certifications", "Career"], shape: "bag" },
+            { title: "Personalized Curriculum", tags: ["Custom Paths", "Mentorship"], shape: "pen" }
           ]}
         />
       </div>
 
-      <div id="services" data-webild-section="FeaturesBentoWidgets" data-webild-section-id="FeaturesBentoWidgets-1" data-section="services" data-tone="deep" data-gallery>
-        <FeaturesBentoWidgets
-          className="bg-transparent"
-          tag="Learning Evolution"
-          title="Designed for Results"
-          description="Experience our adaptive curriculum tailored to your unique learning path."
-          backgroundImageSrc="https://img.b2bpic.net/free-photo/abstract-techno-low-poly-background-with-dark-connecting-dots-lines_1048-6127.jpg"
-          items={[
-            {
-              tag: "Curriculum",
-              title: "Adaptive AI Modules",
-              description: "Smart algorithms tailor lessons to your current technical proficiency.",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-smiley-woman-using-tablet_23-2148793484.jpg",
-              imageAlt: "Side view of smiley woman using tablet",
-              tags: [
-                "AI",
-                "Learning"
-              ]
-            },
-            {
-              title: "Graduation Rate",
-              description: "Students successfully completing tech leadership benchmarks.",
-              value: "98%",
-              valueLabel: "completion rate"
-            },
-            {
-              title: "Real-Time Simulations",
-              description: "Interactive lab environments for instant feedback on code and architecture.",
-              imageSrc: "https://img.b2bpic.net/free-photo/3d-abstract-background-with-flowing-particle-waves_1048-18503.jpg",
-              imageAlt: "3D abstract background with flowing particle waves",
-              tags: [
-                "Interactive",
-                "Core"
-              ]
-            },
-            {
-              title: "Precision Skill Tracking",
-              description: "Monitor real-time mastery across algorithms and neural network design.",
-              rows: [
-                {
-                  label: "Neural Networks",
-                  value: "Mastered"
-                },
-                {
-                  label: "Deep Learning",
-                  value: "In Progress"
-                },
-                {
-                  label: "Model Deployment",
-                  value: "Verified"
-                }
-              ]
-            },
-            {
-              title: "Verified Skills",
-              description: "Industry-aligned certificates earned by tech leaders worldwide.",
-              value: "5k+",
-              valueLabel: "credentials issued"
-            },
-            {
-              tag: "Analytics",
-              title: "Performance Insights",
-              description: "Detailed breakdown of learning speed and retention metrics.",
-              tags: [
-                "Analytics",
-                "Growth"
-              ]
-            }
-          ]}
-        />
+      {/* Section 3: Platform Showcase */}
+      <div id="gallery-tilt-cards" data-section="gallery-tilt-cards" className="py-[var(--section-space)] bg-background text-foreground overflow-hidden">
+        <div className="mx-auto flex w-[var(--container)] flex-col items-center mb-12 text-center">
+          <p className="rounded-full bg-secondary px-3.5 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-secondary-foreground whitespace-nowrap">
+            Curriculum Spotlight
+          </p>
+          <MarkerText as="h2" color="var(--foreground)" className="mt-5 max-w-[16em] font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)]">
+            Master Cutting-Edge AI Domains
+          </MarkerText>
+          <p className="mt-3 max-w-xl font-[family-name:var(--font-body)] text-[length:var(--text-body-lg)] leading-[1.5] text-muted-foreground">
+            Explore interactive modules engineered by industry experts to take you from fundamentals to production deployment.
+          </p>
+        </div>
+        <SpatialCardSlider items={platformCards} autoplay={6} prevLabel="Previous" nextLabel="Next" />
       </div>
 
-      <div id="gallery-tilt-cards" data-webild-section="GalleryTiltCards" data-webild-section-id="GalleryTiltCards-1" data-section="gallery-tilt-cards">
-        <GalleryTiltCards
-          linkLabel="Explore Platform"
-          title="Premium Learning Environment"
-          items={[
-            {
-              title: "Cloud Sync",
-              tag: "Feature",
-              date: "2026",
-              description: "Seamless learning state synchronization across all your devices.",
-              href: "#services",
-              imageSrc: "https://img.b2bpic.net/free-photo/3d-render-network-communications-background-with-low-poly-plexus-design_1048-15687.jpg",
-              imageAlt: "3D render of a network communications background with low poly plexus design"
-            },
-            {
-              title: "Adaptive Dark UI",
-              tag: "Interface",
-              date: "2026",
-              description: "Precision-engineered interface designed for intensive late-night study sessions.",
-              href: "#services",
-              imageSrc: "https://img.b2bpic.net/free-photo/glowing-screen-advanced-technology-digital-remix_53876-124692.jpg",
-              imageAlt: "Glowing screen advanced technology digital remix"
-            },
-            {
-              title: "AI Copilot",
-              tag: "Intelligence",
-              date: "2026",
-              description: "On-demand intelligent tutoring and instant feedback on your code and projects.",
-              href: "#services",
-              imageSrc: "https://img.b2bpic.net/free-photo/3d-low-poly-abstract-background-with-shallow-depth-field_1048-10653.jpg",
-              imageAlt: "3D low poly abstract background with shallow depth of field"
-            },
-            {
-              title: "Peer Collaboration",
-              tag: "Community",
-              date: "2026",
-              description: "Collaborate with high-performing tech learners in synchronized virtual workspaces.",
-              href: "#services",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-diverse-colleagues-handshaking-celebrating-successful-teamwork-thanking-help_1163-5116.jpg",
-              imageAlt: "Smiling diverse colleagues handshaking celebrating successful teamwork, thanking for help"
-            },
-            {
-              title: "Verified Certification",
-              tag: "Credentials",
-              date: "2026",
-              description: "Industry-recognized credentials validating your mastery of modern AI technologies.",
-              href: "#services",
-              imageSrc: "https://img.b2bpic.net/free-photo/glowing-green-checkmark-success-symbol-dark-cosmic-background_84443-91492.jpg",
-              imageAlt: "glowing green checkmark success symbol on dark cosmic background"
-            },
-            {
-              title: "Offline Storage",
-              tag: "Access",
-              date: "2026",
-              description: "Download modules and continue your technical education anywhere without limits.",
-              href: "#services",
-              imageSrc: "https://img.b2bpic.net/free-photo/professional-medic-gives-insight-diagnostic-reports-patient_482257-116757.jpg",
-              imageAlt: "Professional medic gives insight on diagnostic reports for patient"
-            }
-          ]}
-        />
+      {/* Section 4: Learners / Testimonials */}
+      <div id="customers" data-section="customers" className="py-[var(--section-space)] bg-background border-y border-border/40">
+        <div className="mx-auto flex w-[var(--container)] flex-col items-center mb-16 text-center">
+          <p className="rounded-full bg-secondary px-3.5 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-secondary-foreground whitespace-nowrap">
+            Learner Stories
+          </p>
+          <MarkerText as="h2" color="var(--foreground)" className="mt-5 max-w-[16em] font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)]">
+            Trusted by Engineers & Researchers
+          </MarkerText>
+        </div>
+        <LogoCardTestimonials items={testimonialsData} autoplay={7} />
       </div>
 
-      <div id="customers" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="customers">
-        <TestimonialSpotlightCarousel
-          tag="Success Stories"
-          title="Learner Excellence"
-          items={[
-            {
-              company: "TechStream",
-              quote: "The adaptive AI curriculum allowed our analytics team to master neural networks in weeks. GrowthMind AI's hands-on projects directly accelerated our model deployment.",
-              name: "Elena V.",
-              role: "Data Analyst",
-              imageSrc: "https://img.b2bpic.net/free-photo/female-business-analyst-looking-dashboard-with-company-research-results-laptop-screen-remote-corporate-worker-analyzing-diagrams-pie-charts-computer-home-office-evening_482257-48383.jpg",
-              stats: [
-                {
-                  label: "Graduation rate",
-                  value: "98%"
-                },
-                {
-                  label: "Verified skills",
-                  value: "5k+"
-                }
-              ]
-            },
-            {
-              company: "FutureAI",
-              quote: "GrowthMind AI gave me the practical deep learning skills needed to transition into senior engineering. The interactive simulations were unmatched.",
-              name: "Marcus T.",
-              role: "AI Engineer",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-developer-entering-binary-data-terminal-panel_482257-75385.jpg",
-              stats: [
-                {
-                  label: "Course completion",
-                  value: "98%"
-                },
-                {
-                  label: "Career leap",
-                  value: "Senior Role"
-                }
-              ]
-            },
-            {
-              company: "Innovate",
-              quote: "Our entire engineering department upskilled with GrowthMind AI. The structured modules and high-performance learning environment delivered immediate ROI.",
-              name: "Sarah C.",
-              role: "Dev Manager",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-satisfied-group-diverse-entrepreneurs-hugging-each-other_482257-118715.jpg",
-              stats: [
-                {
-                  label: "Team certified",
-                  value: "45 engineers"
-                },
-                {
-                  label: "Deployment speed",
-                  value: "3x faster"
-                }
-              ]
-            }
-          ]}
-        />
-      </div>
-
-      <div id="faq-tray-accordion-1" data-webild-section="FaqTrayAccordion" data-webild-section-id="FaqTrayAccordion-1" data-section="faq-tray-accordion-1">
+      {/* Section 5: FAQ */}
+      <div id="faq-tray-accordion-1" data-section="faq-tray-accordion-1" data-webild-section="FAQ">
         <FaqTrayAccordion
-          tag="Got Questions?"
-          title="Everything You Need"
-          highlight="To Know"
+          tag="FAQ"
+          title="Frequently Asked Questions"
+          highlight="Questions"
           items={[
             {
-              title: "What is AI learning?",
-              description: "Personalized educational content powered by advanced adaptive algorithms."
+              title: "How does the Adaptive Learning Engine work?",
+              description: "Our AI continuously evaluates your comprehension in real-time. If you struggle with a concept, it generates custom explanations, interactive visualizer labs, and targeted practice problems tailored to your unique learning pace."
             },
             {
-              title: "Is it for me?",
-              description: "Whether you are a beginner or professional, we provide courses for everyone."
+              title: "What prerequisites are needed to get started?",
+              description: "GrowthMind AI accommodates learners at all levels. Beginners can start with foundational Python and math paths, while experienced engineers can jump directly into advanced LLM orchestration and deep learning."
             },
             {
-              title: "Do I get a certificate?",
-              description: "Yes, every completed path offers a verifiable digital certificate."
+              title: "Are the certificates industry-recognized?",
+              description: "Yes! Every completed learning path issues a cryptographically verifiable skill badge and portfolio certification that showcases your hands-on code projects to top hiring partners."
             },
             {
-              title: "Is it globally valid?",
-              description: "Our certifications are recognized by leading global technology firms."
-            },
-            {
-              title: "How long does each path take?",
-              description: "Our adaptive learning paths are self-paced, allowing most learners to complete a full track in four to six weeks."
+              title: "Can organizations use GrowthMind AI for team upskilling?",
+              description: "Absolutely. We offer enterprise dashboards, team skill matrices, custom curriculum authoring, and dedicated mentor support for technology organizations."
             }
           ]}
-          help={{
-            label: "Support",
-            title: "Still have questions?",
-            description: "Owen Brooks and our admissions team respond within an hour.",
-            cta: {
-              text: "Talk to support",
-              href: "#contact-dark-form-card"
-            },
-            imageSrc: "https://img.b2bpic.net/free-photo/young-beautiful-smiling-female-trendy-summer-jeans-top-clothes-sexy-carefree-woman-posing-near-blue-wall-studio-positive-brunette-model-having-funcheerful-happy_158538-24942.jpg",
-            imageAlt: "Young beautiful smiling female in trendy summer jeans and top clothes Sexy carefree woman posing near blue wall in studio Positive brunette model having funCheerful and happy"
-          }}
         />
       </div>
 
-      <div id="contact-dark-form-card" data-webild-section="ContactDarkFormCard" data-webild-section-id="ContactDarkFormCard-1" data-section="contact-dark-form-card">
+      {/* Section 6: Contact / Enrollment */}
+      <div id="contact-dark-form-card" data-section="contact-dark-form-card" data-webild-section="Contact">
         <ContactDarkFormCard
-          submitText="Submit Inquiry"
-          successText="Thank you. Our admissions team will reach out shortly."
-          sendingText="Sending..."
-          errorText="Unable to send. Please try again."
+          title="Accelerate Your Career with GrowthMind AI"
+          formTitle="Request Learning Access"
           fields={{
             name: "Full Name",
             email: "Work Email",
-            company: "Organization",
-            message: "Your Learning Goals"
+            company: "Company or University",
+            message: "Tell us about your learning background and career goals."
           }}
           placeholders={{
-            name: "Alex Morgan",
+            name: "e.g. Sarah Jenkins",
             email: "alex@company.com",
-            company: "Company or Institution",
-            message: "Tell us about your learning background and objectives."
+            company: "Tech Corp / University",
+            message: "I want to master AI engineering..."
           }}
-          title="Accelerate Your Future with GrowthMind AI"
+          imageSrc="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80"
+          imageAlt="Learner studying with GrowthMind AI"
         />
       </div>
     </>
