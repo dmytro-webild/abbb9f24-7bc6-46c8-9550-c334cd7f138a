@@ -29,31 +29,31 @@ const platformCards = [
   {
     title: "Machine Learning Architectures",
     description: "Deep dive into transformers, neural networks, and scalable model optimization.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg?_wi=1",
     imageAlt: "Close up on beautiful optical fiber details"
   },
   {
     title: "Full-Stack AI Engineering",
     description: "Build robust AI applications with modern vector databases and microservices.",
-    imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg?_wi=1",
     imageAlt: "Futurism perspective of digital nomads lifestyle"
   },
   {
     title: "Autonomous AI Agents",
     description: "Architect multi-agent systems with self-correcting task execution loops.",
-    imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg?_wi=1",
     imageAlt: "Shoot of fantastic alien"
   },
   {
     title: "Adaptive Data Analytics",
     description: "Real-time telemetry and predictive data pipelines for intelligent platforms.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=1",
     imageAlt: "Close up hands holding tablet"
   },
   {
     title: "Cloud Native AI Infrastructure",
     description: "Scale distributed GPU clusters and low-latency inference endpoints globally.",
-    imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg?_wi=1",
     imageAlt: "Optical fiber background"
   }
 ];
@@ -122,35 +122,35 @@ export default function HomePage() {
             {
               title: "Adaptive Learning Engine",
               description: "Real-time AI comprehension analysis and custom practice problem generation dynamically tuned to your learning pace.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg?_wi=2",
               imageAlt: "Close up on beautiful optical fiber details",
               tone: "secondary",
             },
             {
               title: "Interactive Lab Simulations",
               description: "Hands-on pair-programming style code sandbox with real-time browser execution and live model feedback.",
-              imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg?_wi=2",
               imageAlt: "Futurism perspective of digital nomads lifestyle",
               tone: "muted",
             },
             {
               title: "Precision Skill Matrix",
               description: "Real-time telemetry tracking skill gaps, concept mastery, and continuous career growth milestones.",
-              imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg?_wi=2",
               imageAlt: "Shoot of fantastic alien",
               tone: "card",
             },
             {
               title: "Global Knowledge Mesh",
               description: "Collaborative mentor network, peer code reviews, and distributed AI research community access.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=2",
               imageAlt: "Close up hands holding tablet",
               tone: "deep",
             },
             {
               title: "Verified Skill Badges",
               description: "Cryptographically verifiable certificates and portfolio credentials recognized by top technology hiring partners.",
-              imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg?_wi=2",
               imageAlt: "Optical fiber background",
               tone: "tint",
             },
