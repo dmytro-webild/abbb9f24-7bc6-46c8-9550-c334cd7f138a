@@ -29,32 +29,32 @@ const platformCards = [
   {
     title: "Machine Learning Architectures",
     description: "Deep dive into transformers, neural networks, and scalable model optimization.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg?_wi=1",
-    imageAlt: "Close up on beautiful optical fiber details"
+    imageSrc: "https://img.b2bpic.net/free-photo/happy-office-colleagues-watching-project-presentation-together_74855-10013.jpg",
+    imageAlt: "Happy office colleagues watching project presentation together"
   },
   {
     title: "Full-Stack AI Engineering",
     description: "Build robust AI applications with modern vector databases and microservices.",
-    imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg?_wi=1",
-    imageAlt: "Futurism perspective of digital nomads lifestyle"
+    imageSrc: "https://img.b2bpic.net/free-photo/happy-young-colleagues-sitting-office-coworking-using-laptop_171337-17689.jpg",
+    imageAlt: "Happy young colleagues sitting in office coworking using laptop"
   },
   {
     title: "Autonomous AI Agents",
     description: "Architect multi-agent systems with self-correcting task execution loops.",
-    imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg?_wi=1",
-    imageAlt: "Shoot of fantastic alien"
+    imageSrc: "https://img.b2bpic.net/free-photo/female-graphic-designer-writing-paper_1170-1073.jpg",
+    imageAlt: "Female graphic designer writing on a paper"
   },
   {
     title: "Adaptive Data Analytics",
     description: "Real-time telemetry and predictive data pipelines for intelligent platforms.",
-    imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=1",
-    imageAlt: "Close up hands holding tablet"
+    imageSrc: "https://img.b2bpic.net/free-photo/students-networking_1098-16123.jpg",
+    imageAlt: "Students networking"
   },
   {
     title: "Cloud Native AI Infrastructure",
     description: "Scale distributed GPU clusters and low-latency inference endpoints globally.",
-    imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg?_wi=1",
-    imageAlt: "Optical fiber background"
+    imageSrc: "https://img.b2bpic.net/free-photo/call-center-agent-helping-customers-regain-access-accounts_482257-126006.jpg",
+    imageAlt: "Call center agent helping customers regain access to accounts"
   }
 ];
 
@@ -122,36 +122,36 @@ export default function HomePage() {
             {
               title: "Adaptive Learning Engine",
               description: "Real-time AI comprehension analysis and custom practice problem generation dynamically tuned to your learning pace.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg?_wi=2",
-              imageAlt: "Close up on beautiful optical fiber details",
+              imageSrc: "https://img.b2bpic.net/free-photo/designers-home-office_1098-16201.jpg",
+              imageAlt: "Designers in home office",
               tone: "secondary",
             },
             {
               title: "Interactive Lab Simulations",
               description: "Hands-on pair-programming style code sandbox with real-time browser execution and live model feedback.",
-              imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg?_wi=2",
-              imageAlt: "Futurism perspective of digital nomads lifestyle",
+              imageSrc: "https://img.b2bpic.net/free-photo/group-young-business-people-working-office_158595-5218.jpg",
+              imageAlt: "Group of young business people working in the office",
               tone: "muted",
             },
             {
               title: "Precision Skill Matrix",
               description: "Real-time telemetry tracking skill gaps, concept mastery, and continuous career growth milestones.",
-              imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg?_wi=2",
-              imageAlt: "Shoot of fantastic alien",
+              imageSrc: "https://img.b2bpic.net/free-photo/classmates-writing-learning-study-session_23-2149265749.jpg",
+              imageAlt: "Classmates writing and learning during study session",
               tone: "card",
             },
             {
               title: "Global Knowledge Mesh",
               description: "Collaborative mentor network, peer code reviews, and distributed AI research community access.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg?_wi=2",
-              imageAlt: "Close up hands holding tablet",
+              imageSrc: "https://img.b2bpic.net/free-photo/friends-learning-study-group_23-2149257244.jpg",
+              imageAlt: "Friends learning in a study group",
               tone: "deep",
             },
             {
               title: "Verified Skill Badges",
               description: "Cryptographically verifiable certificates and portfolio credentials recognized by top technology hiring partners.",
-              imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg?_wi=2",
-              imageAlt: "Optical fiber background",
+              imageSrc: "https://img.b2bpic.net/free-photo/colleagues-rejoicing-their-work-business-meeting_176420-5091.jpg",
+              imageAlt: "Colleagues rejoicing their work at business meeting.",
               tone: "tint",
             },
           ]}
@@ -236,8 +236,8 @@ export default function HomePage() {
             company: "Tech Corp / University",
             message: "I want to master AI engineering..."
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/young-female-adult-listening-therapy-music-working-her-bachelor-paper_482257-123353.jpg"
-          imageAlt="Young female adult listening to therapy music and working on her bachelor paper"
+          imageSrc="https://img.b2bpic.net/free-photo/cheerful-young-multiethnic-friends-students-outdoors-using-tablet_171337-18178.jpg"
+          imageAlt="Cheerful young multiethnic friends students outdoors using tablet"
         />
       </div>
     </div>
