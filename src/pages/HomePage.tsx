@@ -6,14 +6,14 @@ import TestimonialSpotlightCarousel from "@/components/sections/testimonial/Test
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
+import FullSiteNeuralBackground from "@/components/kit/FullSiteNeuralBackground";
 import LoaderChipFill from "@/components/loaders/LoaderChipFill";
 
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop
-
-      />
+      <ScrollToneBackdrop />
+      <FullSiteNeuralBackground />
 
       <LoaderChipFill
         label="GrowthMind AI"
