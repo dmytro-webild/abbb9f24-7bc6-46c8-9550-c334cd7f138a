@@ -57,7 +57,7 @@ const SlideArrowButton = (props: SlideArrowButtonProps) => {
         aria-hidden="true"
         className={cn(
           "flex h-[3.25em] w-[3.25em] flex-none items-center justify-center rounded-[calc(var(--radius-button)-0.25rem)] transition-colors",
-          isPrimary ? "bg-sky-400 text-slate-950" : "bg-primary text-primary-foreground"
+          isPrimary ? "bg-accent text-accent-foreground" : "bg-primary text-primary-foreground"
         )}
       >
         <Arrow />
@@ -71,7 +71,7 @@ const SlideArrowButton = (props: SlideArrowButtonProps) => {
       {/* Right Arrow Box: White arrow that leaves on the right on hover */}
       <div
         aria-hidden="true"
-        className="flex h-[3.25em] w-[3.25em] flex-none items-center justify-center rounded-[calc(var(--radius-button)-0.25rem)] bg-white text-slate-950"
+        className="flex h-[3.25em] w-[3.25em] flex-none items-center justify-center rounded-[calc(var(--radius-button)-0.25rem)] bg-white text-slate-800 shadow-xs border border-slate-200/60"
       >
         <Arrow />
       </div>
@@ -81,7 +81,7 @@ const SlideArrowButton = (props: SlideArrowButtonProps) => {
   const sharedClassName = cn(
     "group inline-flex cursor-pointer overflow-hidden rounded-[var(--radius-button)] font-medium font-[family-name:var(--font-body)] no-underline outline-none transition-all duration-300 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed",
     isPrimary
-      ? "bg-primary text-primary-foreground shadow-lg shadow-sky-500/25 hover:bg-sky-400"
+      ? "bg-primary text-primary-foreground shadow-md shadow-sky-500/20 hover:bg-sky-700"
       : "bg-secondary border border-border text-secondary-foreground hover:bg-secondary/80 hover:border-primary/40",
     className
   );

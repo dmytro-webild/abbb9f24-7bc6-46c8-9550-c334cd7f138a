@@ -31,17 +31,17 @@ type LightCurtainHeroProps = {
 };
 
 const LIGHT_CURTAIN_COOL: LightCurtainStop[] = [
-  [0.183, "#000000"],
-  [0.283, "#00155f"],
-  [0.3, "#002174"],
-  [0.4, "#00a8fc"],
-  [0.45, "#e0e2fd"],
-  [0.5, "#c9bdff"],
-  [0.55, "#8f63ff"],
-  [0.64, "#5c2fd8"],
-  [0.76, "#2d1474"],
-  [0.9, "#0b0522"],
-  [1, "#000000"],
+  [0.183, "#f8fafc"],
+  [0.283, "#e0f2fe"],
+  [0.3, "#bae6fd"],
+  [0.4, "#0284c7"],
+  [0.45, "#7dd3fc"],
+  [0.5, "#a5b4fc"],
+  [0.55, "#6366f1"],
+  [0.64, "#818cf8"],
+  [0.76, "#c7d2fe"],
+  [0.9, "#e0e7ff"],
+  [1, "#f8fafc"],
 ];
 
 const DRAW_TIME = 2;
@@ -807,7 +807,7 @@ const LightCurtainHero = ({ title, tag, tagImageSrc, description, primaryButton,
       data-intro="pending"
       className={cn("relative isolate flex min-h-[85vh] w-full flex-col justify-end overflow-hidden bg-transparent px-[var(--gutter)] pb-[var(--section-space)] pt-[clamp(6.5rem,10vh,9rem)] text-foreground", className)}
     >
-      <div ref={hostRef} aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-90 mix-blend-screen" />
+      <div ref={hostRef} aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-70 mix-blend-normal" />
       <div ref={copyRef} className="invisible relative z-[1] mx-auto flex w-[var(--container)] flex-col items-start gap-[1.75rem] min-[880px]:flex-row min-[880px]:items-end min-[880px]:justify-between min-[880px]:gap-[2.5rem]">
         <div className="flex flex-col items-start gap-[1.25rem] max-w-[42rem]">
           {tag && (
