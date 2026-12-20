@@ -150,7 +150,7 @@ export default function InteractiveLabSandbox() {
               onClick={() => setActiveTab(idx)}
               className={`flex items-center gap-2 px-5 py-2.5 rounded-[var(--radius-button)] text-[length:var(--text-body)] font-medium transition-all duration-300 border ${
                 activeTab === idx
-                  ? "bg-primary/15 border-primary/50 text-foreground shadow-lg shadow-sky-950/40"
+                  ? "bg-primary/10 border-primary/40 text-foreground shadow-xs shadow-sky-500/10"
                   : "bg-card/60 border-border text-muted-foreground hover:text-foreground hover:bg-card"
               }`}
             >
@@ -229,15 +229,15 @@ export default function InteractiveLabSandbox() {
           <div className="lg:col-span-5 bg-deep p-[clamp(1.25rem,2.6vw,2.25rem)] text-deep-foreground flex flex-col justify-between">
             <div>
               <div className="flex items-center gap-2 pb-4 mb-4 border-b border-border/60 text-[length:var(--text-small)] font-mono text-muted-foreground">
-                <Terminal className="w-4 h-4 text-emerald-400" />
+                <Terminal className="w-4 h-4 text-emerald-600" />
                 <span>Execution Output Console</span>
               </div>
 
               <div className="space-y-3 font-mono text-[length:var(--text-small)]">
                 {activeModule.outputLogs.map((log, i) => (
                   <div key={i} className="flex items-start gap-2 text-deep-foreground">
-                    <span className="text-emerald-400 font-bold">›</span>
-                    <span className={log.includes("SUCCESS") ? "text-emerald-400 font-semibold" : log.includes("TRAIN") ? "text-primary" : "text-muted-foreground"}>
+                    <span className="text-emerald-600 font-bold">›</span>
+                    <span className={log.includes("SUCCESS") ? "text-emerald-600 font-semibold" : log.includes("TRAIN") ? "text-primary font-medium" : "text-muted-foreground"}>
                       {log}
                     </span>
                   </div>
@@ -255,7 +255,7 @@ export default function InteractiveLabSandbox() {
             {/* Bottom Platform Access CTA */}
             <div className="mt-8 pt-4 border-t border-border/60">
               <div className="flex items-center justify-between text-[length:var(--text-small)] text-muted-foreground mb-4">
-                <span className="flex items-center gap-1.5 text-emerald-400 font-medium">
+                <span className="flex items-center gap-1.5 text-emerald-600 font-medium">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   Self-Paced Sandbox Included
                 </span>

@@ -12,15 +12,15 @@ import HeroTelemetryBar from "@/components/sections/hero/HeroTelemetryBar";
 import InteractiveLabSandbox from "@/components/sections/features/InteractiveLabSandbox";
 
 const heroColours: [number, string][] = [
-  [0.18, "#030712"],
-  [0.28, "#0369a1"],
-  [0.35, "#0284c7"],
-  [0.45, "#38bdf8"],
-  [0.55, "#818cf8"],
-  [0.65, "#6366f1"],
-  [0.78, "#312e81"],
-  [0.9, "#090d16"],
-  [1.0, "#030712"],
+  [0.18, "#f8fafc"],
+  [0.28, "#e0f2fe"],
+  [0.35, "#bae6fd"],
+  [0.45, "#7dd3fc"],
+  [0.55, "#a5b4fc"],
+  [0.65, "#c7d2fe"],
+  [0.78, "#e0e7ff"],
+  [0.9, "#f1f5f9"],
+  [1.0, "#f8fafc"],
 ];
 
 const platformCards = [
@@ -131,7 +131,7 @@ export default function HomePage() {
       {/* Section 3: Platform Showcase */}
       <div id="gallery-tilt-cards" data-section="gallery-tilt-cards" className="relative z-10 py-[var(--section-space)] bg-background/80 backdrop-blur-sm text-foreground overflow-hidden border-t border-border/40">
         <div className="mx-auto flex w-[var(--container)] flex-col items-center mb-12 text-center">
-          <p className="rounded-full bg-sky-500/10 border border-sky-500/20 px-4 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-sky-400 whitespace-nowrap shadow-sm">
+          <p className="rounded-full bg-sky-50 border border-sky-200 px-4 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-sky-700 whitespace-nowrap shadow-xs">
             Curriculum Spotlight
           </p>
           <MarkerText as="h2" color="var(--foreground)" className="mt-5 max-w-[16em] font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)]">
@@ -147,7 +147,7 @@ export default function HomePage() {
       {/* Section 4: Learners / Testimonials */}
       <div id="customers" data-section="customers" className="relative z-10 py-[var(--section-space)] bg-background/90 backdrop-blur-sm border-y border-border/40">
         <div className="mx-auto flex w-[var(--container)] flex-col items-center mb-16 text-center">
-          <p className="rounded-full bg-indigo-500/10 border border-indigo-500/20 px-4 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-indigo-300 whitespace-nowrap shadow-sm">
+          <p className="rounded-full bg-indigo-50 border border-indigo-200 px-4 py-1 text-[length:var(--text-label)] font-medium leading-[1.5] text-indigo-700 whitespace-nowrap shadow-xs">
             Learner Stories
           </p>
           <MarkerText as="h2" color="var(--foreground)" className="mt-5 max-w-[16em] font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)]">

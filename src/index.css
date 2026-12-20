@@ -9,32 +9,32 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #38bdf8;
-  --primary-cta-text: #030712;
-  --secondary-cta: #1e293b;
-  --secondary-cta-text: #f8fafc;
-  --background-accent: #818cf8;
+  --primary-cta: #0284c7;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #f1f5f9;
+  --secondary-cta-text: #0f172a;
+  --background-accent: #6366f1;
 
-  --background: #07090e;
-  --foreground: #f8fafc;
-  --card: #0f1420;
-  --card-foreground: var(--foreground);
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
   --popover: var(--card);
   --popover-foreground: var(--foreground);
   --primary: var(--primary-cta);
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #111827;
-  --muted-foreground: #94a3b8;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --deep: #030712;
-  --deep-foreground: #f8fafc;
+  --deep: #f1f5f9;
+  --deep-foreground: #0f172a;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: rgba(255, 255, 255, 0.08);
-  --input: rgba(255, 255, 255, 0.1);
+  --border: rgba(15, 23, 42, 0.08);
+  --input: rgba(15, 23, 42, 0.06);
   --ring: var(--primary-cta);
 
   --font-heading: "Geist", "Inter Display", ui-sans-serif, system-ui, sans-serif;
@@ -405,7 +405,7 @@
 
   [data-card="white"] .kit-card {
     background: var(--card);
-    box-shadow: 0 0 0 1px var(--border);
+    box-shadow: 0 4px 24px -4px rgba(15, 23, 42, 0.05), 0 0 0 1px var(--border);
   }
 
   [data-card="deep"] .kit-card {
@@ -437,8 +437,8 @@
   [data-pattern="glow"] .kit-pattern {
     display: block;
     background:
-      radial-gradient(40% 35% at 15% 10%, color-mix(in oklch, var(--accent) 18%, transparent), transparent 70%),
-      radial-gradient(45% 40% at 90% 20%, color-mix(in oklch, var(--secondary) 90%, transparent), transparent 70%);
+      radial-gradient(40% 35% at 15% 10%, color-mix(in oklch, var(--accent) 10%, transparent), transparent 70%),
+      radial-gradient(45% 40% at 90% 20%, color-mix(in oklch, var(--primary) 12%, transparent), transparent 70%);
   }
 }
 
