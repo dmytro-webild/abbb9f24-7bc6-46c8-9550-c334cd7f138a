@@ -1,7 +1,9 @@
 import NameWipeLoader from "@/components/showcase/NameWipeLoader";
 import LightCurtainHero from "@/components/showcase/LightCurtainHero";
 import WarpGradientBackground from "@/components/showcase/WarpGradientBackground";
-import ParticleBento from "@/components/showcase/ParticleBento";
+import GlyphDomeBackground from "@/components/showcase/GlyphDomeBackground";
+import GlyphFluidWake from "@/components/showcase/GlyphFluidWake";
+import StackingCards3D from "@/components/showcase/StackingCards3D";
 import SpatialCardSlider from "@/components/showcase/SpatialCardSlider";
 import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
@@ -90,35 +92,68 @@ export default function HomePage() {
 
       {/* Section 1: Hero */}
       <div id="hero" data-section="hero" data-webild-section="Hero" className="relative z-10">
-        <WarpGradientBackground palette="glacier" speed={0.4} pointerStrength={1.6} className="w-full">
-          <LightCurtainHero
-            title={"Personalized AI Education\nEngineered for Mastery"}
-            tag="Next-Gen Adaptive Learning Platform"
-            description="GrowthMind AI dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
-            primaryButton={{ text: "Explore Platform", href: "#services" }}
-            secondaryButton={{ text: "Get Started Free", href: "#contact-dark-form-card" }}
-            colours={heroColours}
-          />
-        </WarpGradientBackground>
+        <GlyphDomeBackground colors={["#2a0752", "#9a1ee6", "#c99cf2", "#eeeaf0", "#e1244f"]}>
+          <GlyphFluidWake preset="hexRain">
+            <WarpGradientBackground palette="glacier" speed={0.4} pointerStrength={1.6} className="w-full">
+              <LightCurtainHero
+                title={"Personalized AI Education\nEngineered for Mastery"}
+                tag="Next-Gen Adaptive Learning Platform"
+                description="GrowthMind AI dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
+                primaryButton={{ text: "Explore Platform", href: "#services" }}
+                secondaryButton={{ text: "Get Started Free", href: "#contact-dark-form-card" }}
+                colours={heroColours}
+              />
+            </WarpGradientBackground>
+          </GlyphFluidWake>
+        </GlyphDomeBackground>
       </div>
 
       {/* Hero Live Telemetry Metric Strip */}
       <HeroTelemetryBar />
 
-      {/* Section 2: Features / Core Intelligence */}
+      {/* Section 2: Features / Core Intelligence (Stacking Cards 3D) */}
       <div id="services" data-section="services" data-webild-section="Services" className="relative z-10">
-        <ParticleBento
+        <StackingCards3D
           label="Core Intelligence"
           title="Dynamic WebGL & AI Powered Learning Engine"
           primaryButton={{ text: "View Course Modules", href: "#gallery-tilt-cards" }}
           secondaryButton={{ text: "Enroll Now", href: "#contact-dark-form-card" }}
           items={[
-            { title: "Adaptive Learning Engine", tags: ["Adaptive", "Real-Time AI"], shape: "screen" },
-            { title: "Interactive Lab Simulations", tags: ["Hands-on", "Live Code"], shape: "code" },
-            { title: "Precision Skill Matrix", tags: ["Analytics", "Gap Tracking"], shape: "chart" },
-            { title: "Global Knowledge Mesh", tags: ["Global", "Mentorship"], shape: "globe" },
-            { title: "Verified Skill Badges", tags: ["Certifications", "Career"], shape: "bag" },
-            { title: "Personalized Curriculum", tags: ["Custom Paths", "Mentorship"], shape: "pen" }
+            {
+              title: "Adaptive Learning Engine",
+              description: "Real-time AI comprehension analysis and custom practice problem generation dynamically tuned to your learning pace.",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-beautiful-optical-fiber-details_23-2149212553.jpg",
+              imageAlt: "Close up on beautiful optical fiber details",
+              tone: "secondary",
+            },
+            {
+              title: "Interactive Lab Simulations",
+              description: "Hands-on pair-programming style code sandbox with real-time browser execution and live model feedback.",
+              imageSrc: "https://img.b2bpic.net/free-photo/futurism-perspective-digital-nomads-lifestyle_23-2151252418.jpg",
+              imageAlt: "Futurism perspective of digital nomads lifestyle",
+              tone: "muted",
+            },
+            {
+              title: "Precision Skill Matrix",
+              description: "Real-time telemetry tracking skill gaps, concept mastery, and continuous career growth milestones.",
+              imageSrc: "https://img.b2bpic.net/free-photo/shoot-fantastic-alien_23-2151648297.jpg",
+              imageAlt: "Shoot of fantastic alien",
+              tone: "card",
+            },
+            {
+              title: "Global Knowledge Mesh",
+              description: "Collaborative mentor network, peer code reviews, and distributed AI research community access.",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-hands-holding-tablet_23-2149105728.jpg",
+              imageAlt: "Close up hands holding tablet",
+              tone: "deep",
+            },
+            {
+              title: "Verified Skill Badges",
+              description: "Cryptographically verifiable certificates and portfolio credentials recognized by top technology hiring partners.",
+              imageSrc: "https://img.b2bpic.net/free-photo/optical-fiber-background_23-2149301603.jpg",
+              imageAlt: "Optical fiber background",
+              tone: "tint",
+            },
           ]}
         />
       </div>
