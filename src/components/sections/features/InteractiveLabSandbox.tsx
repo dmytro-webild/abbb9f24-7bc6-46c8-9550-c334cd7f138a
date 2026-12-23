@@ -14,10 +14,10 @@ const labModules = [
     badge: "Interactive Lab",
     description: "Explore parameter-efficient LoRA adapters and quantization pipelines on custom datasets.",
     stats: { speed: "Optimized", memory: "Low VRAM", accuracy: "High Precision" },
-    codeSnippet: `import { GrowthMindCore, LoRAConfig } from "@growthmind/ai";
+    codeSnippet: `import { SynapseFlowCore, LoRAConfig } from "@synapseflow/ai";
 
 // Initialize adaptive fine-tuning pipeline
-const pipeline = new GrowthMindCore.FineTuner({
+const pipeline = new SynapseFlowCore.FineTuner({
   baseModel: "llama-3-70b-instruct",
   loraRank: 16,
   targetModules: ["q_proj", "v_proj"],
@@ -40,7 +40,7 @@ await pipeline.train({ dataset: "custom_domain_corpus" });`,
     badge: "Production Ready",
     description: "Architect self-healing agent topologies with dynamic DAG execution and tool routing.",
     stats: { throughput: "120 ops/s", latency: "14ms", reliability: "99.99%" },
-    codeSnippet: `import { AgentOrchestrator, ToolRegistry } from "@growthmind/agents";
+    codeSnippet: `import { AgentOrchestrator, ToolRegistry } from "@synapseflow/agents";
 
 const orchestrator = new AgentOrchestrator({
   maxRetries: 3,
@@ -66,7 +66,7 @@ orchestrator.registerAgent("ResearchAgent", {
     badge: "Enterprise",
     description: "High-dimensional vector embeddings with hybrid dense-sparse retrieval pipelines.",
     stats: { recall: "98.7% @ k=5", indexTime: "0.4ms", scale: "10B Vectors" },
-    codeSnippet: `import { VectorIndex, HybridRetriever } from "@growthmind/rag";
+    codeSnippet: `import { VectorIndex, HybridRetriever } from "@synapseflow/rag";
 
 const index = new VectorIndex({
   dimension: EMBEDDING_DIM,
@@ -119,8 +119,8 @@ export default function InteractiveLabSandbox() {
           </motion.p>
 
           <MakroTitle
-            text="Experience the GrowthMind Interactive Simulator"
-            highlight="GrowthMind Interactive Simulator"
+            text="Experience the SynapseFlow Interactive Simulator"
+            highlight="SynapseFlow Interactive Simulator"
             className="mt-5 max-w-[20em] text-center text-[length:var(--text-h1)] leading-[1.2] tracking-[var(--heading-tracking)]"
           />
 
