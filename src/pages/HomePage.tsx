@@ -60,7 +60,7 @@ const platformCards = [
 
 const testimonialsData = [
   {
-    quote: "GrowthMind AI completely reshaped how I master complex algorithms. The adaptive feedback loop cut my learning curve in half.",
+    quote: "SynapseFlow completely reshaped how I master complex algorithms. The adaptive feedback loop cut my learning curve in half.",
     name: "Alex Rivera",
     role: "Senior AI Engineer, NeuralScale",
     logoText: "NeuralScale",
@@ -88,7 +88,7 @@ export default function HomePage() {
       {/* Dynamic Laser Beams Background across page */}
       <BeamsBackground lines={54} beams={48} className="fixed inset-0 z-0 opacity-40 pointer-events-none" />
 
-      <NameWipeLoader name="GrowthMind AI" />
+      <NameWipeLoader name="SynapseFlow" />
 
       {/* Section 1: Hero */}
       <div id="hero" data-section="hero" data-webild-section="Hero" className="relative z-10">
@@ -98,7 +98,7 @@ export default function HomePage() {
               <LightCurtainHero
                 title={"Personalized AI Education\nEngineered for Mastery"}
                 tag="Next-Gen Adaptive Learning Platform"
-                description="GrowthMind AI dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
+                description="SynapseFlow dynamically maps your skills, pinpoints knowledge gaps, and adapts every lesson in real-time to accelerate your tech career."
                 primaryButton={{ text: "Explore Platform", href: "#services" }}
                 secondaryButton={{ text: "Get Started Free", href: "#contact-dark-form-card" }}
                 colours={heroColours}
@@ -205,14 +205,14 @@ export default function HomePage() {
             },
             {
               title: "What prerequisites are needed to get started?",
-              description: "GrowthMind AI accommodates learners at all levels. Beginners can start with foundational Python and math paths, while experienced engineers can jump directly into advanced LLM orchestration and deep learning."
+              description: "SynapseFlow accommodates learners at all levels. Beginners can start with foundational Python and math paths, while experienced engineers can jump directly into advanced LLM orchestration and deep learning."
             },
             {
               title: "Are the certificates industry-recognized?",
               description: "Yes! Every completed learning path issues a cryptographically verifiable skill badge and portfolio certification that showcases your hands-on code projects to top hiring partners."
             },
             {
-              title: "Can organizations use GrowthMind AI for team upskilling?",
+              title: "Can organizations use SynapseFlow for team upskilling?",
               description: "Absolutely. We offer enterprise dashboards, team skill matrices, custom curriculum authoring, and dedicated mentor support for technology organizations."
             }
           ]}
@@ -222,7 +222,7 @@ export default function HomePage() {
       {/* Section 6: Contact / Enrollment */}
       <div id="contact-dark-form-card" data-section="contact-dark-form-card" data-webild-section="Contact" className="relative z-10">
         <ContactDarkFormCard
-          title="Accelerate Your Career with GrowthMind AI"
+          title="Accelerate Your Career with SynapseFlow"
           formTitle="Request Learning Access"
           fields={{
             name: "Full Name",
