@@ -9,7 +9,7 @@ import LogoCardTestimonials from "@/components/showcase/LogoCardTestimonials";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
 import MarkerText from "@/components/kit/MarkerText";
-import BeamsBackground from "@/components/kit/BeamsBackground";
+import StrandField from "@/components/kit/StrandField";
 import HeroTelemetryBar from "@/components/sections/hero/HeroTelemetryBar";
 import InteractiveLabSandbox from "@/components/sections/features/InteractiveLabSandbox";
 
@@ -85,8 +85,8 @@ const testimonialsData = [
 export default function HomePage() {
   return (
     <div className="relative isolate">
-      {/* Dynamic Laser Beams Background across page */}
-      <BeamsBackground lines={54} beams={48} className="fixed inset-0 z-0 opacity-40 pointer-events-none" />
+      {/* Glowing threads background behind page */}
+      <StrandField />
 
       <NameWipeLoader name="SynapseFlow" />
 
